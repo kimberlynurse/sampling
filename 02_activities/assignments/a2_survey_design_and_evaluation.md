@@ -44,7 +44,7 @@ The number of your chosen topic: `1`
 
 Describe the purpose of your survey:
 ```
-The purpose of this cross-sectional study is to examine the factors related to high levels of employee turnover and employee satisfaction in entry- and lower-level positions across departments in a large tech company.
+The purpose of this cross-sectional study is to examine the factors related to high levels of employee turnover in entry- and lower-level positions across departments in a large tech company. This study also evaluates employee satisfaction in entry- and lower-level positions across departments in the company to determine where improvements can be made.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
